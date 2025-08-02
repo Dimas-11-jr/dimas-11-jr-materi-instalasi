@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Materi Instalasi Komputer & Software</title>
+    <meta name="description" content="Materi lengkap dan terperinci tentang cara instalasi komputer, hardware, sistem operasi, dan software penting.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome (untuk ikon) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Link ke file CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header & Navigasi -->
+    <header id="main-header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-desktop"></i>
+                <h1>Panduan Instalasi</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#persiapan">Persiapan</a></li>
+                    <li><a href="#rakit-pc">Rakit PC</a></li>
+                    <li><a href="#instalasi-os">Instalasi OS</a></li>
+                    <li><a href="#instalasi-software">Software</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+            </nav>
+            <div class="header-features">
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="Cari topik...">
+                    <i class="fas fa-search"></i>
+                </div>
+                <button id="theme-toggle" title="Ubah Tema">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="container">
+            <h2>Kuasai Seni Merakit dan Instalasi Komputer dari Nol!</h2>
+            <p>Panduan terperinci untuk pemula hingga mahir, lengkap dengan langkah-langkah praktis dan tips troubleshooting.</p>
+            <a href="#persiapan" class="btn-primary">Mulai Belajar</a>
+        </div>
+    </section>
+
+    <main id="main-content" class="container">
+        <!-- Bagian 1: Persiapan -->
+        <section id="persiapan" class="content-section">
+            <h2><i class="fas fa-cogs"></i> Tahap 1: Persiapan Hardware dan Software</h2>
+            <p>Persiapan yang matang adalah kunci keberhasilan. Pastikan Anda memiliki semua komponen dan alat yang diperlukan sebelum memulai.</p>
+            <div class="card-grid">
+                <div class="card">
+                    <h3><i class="fas fa-microchip"></i> Checklist Hardware Utama</h3>
+                    <ul>
+                        <li>Processor (CPU)</li>
+                        <li>Motherboard</li>
+                        <li>RAM (Random Access Memory)</li>
+                        <li>Storage (SSD/HDD)</li>
+                        <li>VGA Card (GPU) - Opsional jika CPU punya grafis terintegrasi</li>
+                        <li>Power Supply Unit (PSU)</li>
+                        <li>Casing Komputer</li>
+                        <li>Monitor, Keyboard, Mouse</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3><i class="fas fa-tools"></i> Alat Bantu Perakitan</h3>
+                    <ul>
+                        <li>Obeng Plus (+)</li>
+                        <li>Cable Ties (untuk manajemen kabel)</li>
+                        <li>Gelang Anti-Statis (disarankan)</li>
+                        <li>Senter kecil (opsional)</li>
+                        <li>Thermal Paste (biasanya sudah terpasang di pendingin CPU bawaan)</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3><i class="fab fa-windows"></i> Persiapan Software</h3>
+                    <ul>
+                        <li>File ISO Sistem Operasi (Windows, Linux, dll)</li>
+                        <li>USB Flash Drive (minimal 8GB)</li>
+                        <li>Software untuk membuat bootable USB (e.g., Rufus, Ventoy)</li>
+                        <li>Komputer lain untuk membuat bootable USB</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Bagian 2: Merakit PC -->
+        <section id="rakit-pc" class="content-section">
+            <h2><i class="fas fa-screwdriver-wrench"></i> Tahap 2: Merakit Komponen PC</h2>
+            <p>Ikuti langkah-langkah ini secara berurutan untuk menghindari kesalahan. Bekerjalah di permukaan yang bersih dan tidak berkarpet.</p>
+            <details>
+                <summary>Langkah 1: Pasang CPU ke Motherboard</summary>
+                <p>Buka tuas pengunci soket CPU, cocokkan tanda segitiga pada CPU dengan yang ada di soket, letakkan CPU dengan hati-hati, lalu kunci kembali tuasnya. Jangan menekan CPU dengan paksa!</p>
+            </details>
+            <details>
+                <summary>Langkah 2: Pasang RAM</summary>
+                <p>Buka pengunci slot RAM, cocokkan lekukan pada stik RAM dengan tonjolan di slot, lalu tekan kedua ujungnya hingga tuas pengunci berbunyi "klik" dan mengunci otomatis.</p>
+            </details>
+            <details>
+                <summary>Langkah 3: Pasang Motherboard ke Casing</summary>
+                <p>Pasang I/O shield ke casing terlebih dahulu. Kemudian, pasang dudukan (standoff) pada casing sesuai dengan lubang baut di motherboard. Letakkan motherboard dan kencangkan bautnya.</p>
+            </details>
+            <details>
+                <summary>Langkah 4: Pasang Power Supply (PSU) dan Storage (SSD/HDD)</summary>
+                <p>Pasang PSU pada tempatnya di casing dan kencangkan bautnya. Pasang juga SSD atau HDD pada drive bay yang tersedia.</p>
+            </details>
+             <details>
+                <summary>Langkah 5: Sambungkan Kabel-kabel</summary>
+                <p>Ini adalah bagian yang paling rumit. Sambungkan: Kabel power 24-pin ATX, kabel power 8-pin CPU, kabel front panel (power switch, reset, LED), kabel USB & Audio depan, dan kabel SATA untuk storage.</p>
+            </details>
+        </section>
+
+        <!-- Bagian 3: Instalasi Sistem Operasi -->
+        <section id="instalasi-os" class="content-section">
+            <h2><i class="fab fa-ubuntu"></i> Tahap 3: Instalasi Sistem Operasi (OS)</h2>
+            <p>Setelah PC dirakit, saatnya memberinya "nyawa" dengan menginstall Sistem Operasi.</p>
+            <ol>
+                <li><strong>Buat Bootable USB:</strong> Gunakan software seperti Rufus di komputer lain untuk "membakar" file ISO Windows/Linux ke USB Flash Drive.</li>
+                <li><strong>Masuk ke BIOS/UEFI:</strong> Nyalakan PC baru Anda dan tekan tombol untuk masuk BIOS (biasanya Del, F2, F10, atau F12).</li>
+                <li><strong>Atur Boot Priority:</strong> Di dalam BIOS, cari menu 'Boot' dan atur agar USB Drive menjadi prioritas pertama.</li>
+                <li><strong>Simpan & Restart:</strong> Simpan pengaturan BIOS dan komputer akan restart, lalu akan memulai proses instalasi dari USB.</li>
+                <li><strong>Ikuti Proses Instalasi:</strong> Pilih bahasa, zona waktu, dan saat ditanya "Where do you want to install Windows?", pilih drive SSD/HDD Anda yang masih kosong (unallocated space) dan klik 'Next'.</li>
+            </ol>
+            <div class="code-block">
+                <pre><code># Contoh pengaturan Rufus untuk Windows (UEFI)
+Device: [Pilih USB Anda]
+Boot selection: [Pilih file ISO Windows Anda]
+Partition scheme: GPT
+Target system: UEFI (non CSM)
+File system: NTFS
+</code></pre>
+            </div>
+        </section>
+
+        <!-- Bagian 4: Instalasi Driver & Software -->
+        <section id="instalasi-software" class="content-section">
+            <h2><i class="fas fa-download"></i> Tahap 4: Instalasi Driver & Software Esensial</h2>
+            <p>OS sudah terpasang, tapi perangkat keras belum bisa bekerja optimal tanpa driver.</p>
+            <h3>Instalasi Driver</h3>
+            <p>Driver adalah perangkat lunak yang menjembatani komunikasi antara OS dan hardware. Urutan instalasi yang disarankan:</p>
+            <ul>
+                <li><strong>Driver Chipset:</strong> Paling penting, install dari website produsen motherboard.</li>
+                <li><strong>Driver Grafis (VGA):</strong> Unduh dari website NVIDIA, AMD, atau Intel.</li>
+                <li><strong>Driver Audio & LAN:</strong> Biasanya juga dari website produsen motherboard.</li>
+                <li><strong>Lainnya:</strong> Driver untuk WiFi, Bluetooth, dll jika ada.</li>
+            </ul>
+            <h3>Software Esensial</h3>
+            <p>Setelah semua driver terpasang, install software berikut untuk produktivitas:</p>
+            <ul>
+                <li><strong>Web Browser:</strong> Google Chrome, Mozilla Firefox.</li>
+                <li><strong>Office Suite:</strong> Microsoft Office, LibreOffice.</li>
+                <li><strong>Media Player:</strong> VLC Media Player.</li>
+                <li><strong>Antivirus:</strong> Windows Defender (bawaan) sudah cukup baik, atau Avast, AVG.</li>
+                <li><strong>File Archiver:</strong> 7-Zip, WinRAR.</li>
+            </ul>
+        </section>
+        
+        <!-- Bagian 5: FAQ & Troubleshooting -->
+        <section id="faq" class="content-section">
+            <h2><i class="fas fa-question-circle"></i> FAQ & Troubleshooting</h2>
+            <p>Menemui masalah? Cek beberapa pertanyaan umum di bawah ini.</p>
+            <details>
+                <summary>Komputer tidak mau menyala sama sekali.</summary>
+                <p><strong>Solusi:</strong> 1. Cek apakah kabel power dari stopkontak ke PSU sudah terpasang dengan benar. 2. Pastikan tombol di belakang PSU dalam posisi ON (I). 3. Periksa kembali koneksi kabel power switch dari front panel ke motherboard.</p>
+            </details>
+            <details>
+                <summary>Komputer menyala tapi tidak ada tampilan di monitor.</summary>
+                <p><strong>Solusi:</strong> 1. Pastikan kabel monitor (HDMI/DisplayPort) terpasang ke VGA Card, bukan ke port di motherboard (jika Anda memakai VGA Card). 2. Cek apakah RAM sudah terpasang dengan benar dan kencang. Coba pasang satu keping RAM saja. 3. Pastikan kabel power 8-pin CPU sudah terpasang.</p>
+            </details>
+            <details>
+                <summary>Instalasi Windows gagal atau 'error'.</summary>
+                <p><strong>Solusi:</strong> 1. Coba buat ulang bootable USB, mungkin file korup. 2. Coba ganti port USB yang digunakan. 3. Pastikan pengaturan di BIOS (GPT/MBR, UEFI/Legacy) sudah sesuai dengan cara Anda membuat bootable USB.</p>
+            </details>
+        </section>
+
+    </main>
+    
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>© 2025 Materi Instalasi Komputer by Dimas Pramudya kusuma Wardana, S.Pd.. Dibuat dengan <i class="fas fa-heart"></i>.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Tombol Back to Top -->
+    <a href="#" id="back-to-top" title="Kembali ke atas">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <!-- Link ke file JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
